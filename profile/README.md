@@ -12,5 +12,8 @@ InkCommons explores shared foundations for digital ink across applications. Capt
 
 - **[InkCommons Core](https://github.com/InkCommons/inkcommons-core)** — experimental shared components for ink and drawing.
 - **[InkCommons for Obsidian](https://github.com/InkCommons/inkcommons-obsidian)** — a community plugin preview for handwritten notes.
+- **[InkCommons Plugin](https://github.com/InkCommons/inkcommons-plugin)** — the host-independent layer between applications and the shared editor.
+- **[InkCommons Cursive](https://github.com/InkCommons/inkcommons-cursive)** — experimental synthetic handwriting in Rust and Python, from French cursive to other writing systems.
+- **[Example vault](https://github.com/InkCommons/inkcommons-example-vault)** — an Obsidian notebook to try the plugin.
 
 The project is in early development. Formats and integrations continue to evolve.
